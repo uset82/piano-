@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "d:/HVL2025/microcontroller/PIANOPROJECT/PIANO",
+    "command": "arm-none-eabi-gcc -mcpu=cortex-m7 -mthumb -std=gnu11 -DUSE_HAL_DRIVER -DSTM32F767xx -DHSE_VALUE=8000000 -DLED_ACTIVE_HIGH=1 -IInc -ISrc -IDrivers/STM32F7xx_HAL_Driver/Inc -IDrivers/STM32F7xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Include -IDrivers/CMSIS/Device/ST/STM32F7xx/Include -c Src/main.c -o Src/main.o",
+    "file": "Src/main.c"
+  }
+]

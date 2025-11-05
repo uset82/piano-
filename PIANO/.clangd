@@ -1,0 +1,17 @@
+CompileFlags:
+  Add:
+    - -IInc
+    - -ISrc
+    - -IDrivers/STM32F7xx_HAL_Driver/Inc
+    - -IDrivers/CMSIS/Include
+    - -IDrivers/CMSIS/Device/ST/STM32F7xx/Include
+    - -DSTM32F767xx
+    - -DUSE_HAL_DRIVER
+    - -DHSE_VALUE=8000000
+    - -DLED_ACTIVE_HIGH=1
+    - -mcpu=cortex-m7
+    - -mthumb
+    - -IC:/Users/carlos/.platformio/packages/toolchain-gccarmnoneeabi/arm-none-eabi/include
+    - -IC:/Users/carlos/.platformio/packages/toolchain-gccarmnoneeabi@1.120301.0/arm-none-eabi/include
+    - -IC:/Users/carlos/.platformio/packages/toolchain-gccarmnoneeabi@1.90201.191206/arm-none-eabi/include
+    - -IC:/Users/carlos/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/arm-none-eabi/include

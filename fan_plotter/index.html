@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Fan Project - Serial Plotter</title>
+  </head>
+  <body>
+    <canvas id="star-bg"></canvas>
+    <div id="app" class="glassy">
+      <div class="badge-glass">Made by <span class="ios26">Carlos Carpio</span> <span class="geek">🤓</span></div>
+      <h1 class="glassy-title">Mini Fan Project <span class="comet">☄️</span></h1>
+      <p class="glassy-sub">STM32F767ZI Nucleo | TMP36 Sensor | Servo Motor | DC Motor <span class="electronics">🔌⚡</span></p>
+
+      <div class="glassy-btns">
+        <button id="connect" class="glassy-btn">Connect to Serial Port</button>
+        <button id="disconnect" class="glassy-btn" disabled>Disconnect</button>
+      </div>
+
+      <div id="status" class="glassy-status">Status: <span id="statusText">Disconnected</span></div>
+
+      <div class="charts">
+        <div class="chart-container glassy-card">
+          <h2>Temperature (&deg;C)</h2>
+          <canvas id="chartTemp" width="800" height="200"></canvas>
+          <p id="currentTemp">Current: -- &deg;C</p>
+        </div>
+
+        <div class="chart-container glassy-card">
+          <h2>Potentiometer (ADC Value)</h2>
+          <canvas id="chartPot" width="800" height="200"></canvas>
+          <p id="currentPot">Current: -- ADC</p>
+        </div>
+
+        <div class="chart-container glassy-card">
+          <h2>Servo Angle (&deg;)</h2>
+          <canvas id="chartServo" width="800" height="200"></canvas>
+          <p id="currentServo">Current: -- &deg;</p>
+        </div>
+
+        <div class="chart-container glassy-card">
+          <h2>Motor Speed (PWM)</h2>
+          <canvas id="chartMotor" width="800" height="200"></canvas>
+          <p id="currentMotor">Current: -- PWM</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+    <script src="/src/starbg.js"></script>
+  </body>
+</html>
